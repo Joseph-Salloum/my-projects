@@ -29,7 +29,7 @@ Add, update, delete, mark and list tasks from your terminal — tasks are saved 
 The project is already compiled, run this command to make sure you are in the right directory and then use the run command specified below:
 
 ```bash
-cd <paste-the-path-to-TaskManager-folder>
+cd <paste-the-path-to-TaskTrackerCLI-folder>
 #example: cd "C:\Users\JOSEPH\Desktop\Programming Projects\Java Projects\TaskManager"
 ```
 
