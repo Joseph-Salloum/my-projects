@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "description": "Implementing fromJson method in my JsonParser library",
+        "status": "DONE",
+        "createdAt": "2025-09-06T02:29:47.8834936",
+        "updatedAt": "2025-09-06T02:30:08.9450084"
+    },
+    {
+        "id": 2,
+        "description": "Finishing pantheon 5 in Hollow Knight",
+        "status": "INPROGRESS",
+        "createdAt": "2025-09-06T02:30:40.3530242",
+        "updatedAt": "2025-09-06T02:35:19.6399674"
+    },
+    {
+        "id": 3,
+        "description": "Finishing Build Tools topic in Java's roadmap before the end of the holiday",
+        "status": "INPROGRESS",
+        "createdAt": "2025-09-06T02:32:46.9118479",
+        "updatedAt": "2025-09-06T02:33:00.0012147"
+    },
+    {
+        "id": 4,
+        "description": "Update TaskTrackerApp to store tasks in .json file instead of .txt file and put it on github",
+        "status": "INPROGRESS",
+        "createdAt": "2025-09-06T02:33:54.2016697",
+        "updatedAt": "2025-09-06T02:34:21.2109951"
+    }
+]
