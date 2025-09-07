@@ -30,7 +30,7 @@ The project is already compiled, run this command to make sure you are in the ri
 
 ```bash
 cd <paste-the-path-to-TaskTrackerCLI-folder>
-#example: cd "C:\Users\JOSEPH\Desktop\Programming Projects\Java Projects\TaskManager"
+#example: cd "C:\Users\JOSEPH\Desktop\Programming Projects\Java Projects\TaskTrackerCLI"
 ```
 
 ### Run
